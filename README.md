@@ -11,3 +11,5 @@ I'm interested in software development, building useful projects, and exploring 
 ---
 
 **GitHub:** [@abbas-nader](https://github.com/abbas-nader)
+
+**Email:** [abbasnader2025@gmail.com](mailto:abbasnader2025@gmail.com)
