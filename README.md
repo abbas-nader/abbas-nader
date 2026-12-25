@@ -1,6 +1,13 @@
-<div align="center">
-
 # Hi, I'm Abbas 👋
 
-I enjoy building software, exploring new technologies, and continuously improving my development skills.
-</div>
+### Developer
+
+I'm interested in software development, building useful projects, and exploring new technologies.
+
+- 💻 Interested in software development
+- 🌱 Always learning and improving my skills
+- 🚀 Exploring new ideas and building projects
+
+---
+
+**GitHub:** [@abbas-nader](https://github.com/abbas-nader)
